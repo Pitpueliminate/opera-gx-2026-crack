@@ -2,7 +2,9 @@
 
 Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects
 
-[![Install on Windows](screenshots/btn_download.png)](#)
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 Opera GX 2026 is Opera's gaming-focused browser for Windows, currently at version 142.0.6098.68, released on 22 December 2026 on top of Chromium 159. The whole thing is built around GX Control, a set of sliders and gauges that cap how much CPU, RAM and network bandwidth the browser may take, so downloads, streams and background tabs stay off your game's resources. Twitch and Discord sit in the sidebar, and colours, wallpapers, sounds and layout can all be swapped to match your setup.
 
@@ -17,6 +19,10 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 ![Opera GX with Discord Discover page open beside the gaming sidebar](screenshots/operagx_discord_sidebar.png)
 
 ![Opera GX Corner start page with game release calendar and gaming news](screenshots/operagx_gx_corner.png)
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## What's inside
 
@@ -81,6 +87,10 @@ Opera GX adds the gamer layer on the same core: GX Control limiters, Hot Tab Kil
 ## Notes
 
 Unofficial build. This Windows package is assembled by independent maintainers and is not an Opera release. Trademarks belong to their owners, and the build comes with no warranty.
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## License
 
