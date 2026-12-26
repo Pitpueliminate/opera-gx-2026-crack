@@ -1,6 +1,11 @@
-# Opera GX 2026
-
-Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects
+<p align="center"><img src="screenshots/logo.png" alt="Opera GX 2026 logo" width="96"></p>
+<h1 align="center">Opera GX 2026</h1>
+<p align="center">Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-142.0.6098.68-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -64,25 +69,40 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 
 ## FAQ
 
-### Is Opera GX free?
+<details>
+<summary>Is Opera GX free?</summary>
 
 Yes. Opera GX is freeware, distributed by Opera with no payment or subscription limits. The VPN and ad blocker inside it are free too; VPN Pro is a separate optional service.
 
-### Does Opera GX slow down my PC?
+</details>
+
+<details>
+<summary>Does Opera GX slow down my PC?</summary>
 
 It is designed for the opposite. GX Control caps RAM, CPU and network usage, and Hot Tab Killer frees resources when a game needs them. Build 142.0.6098.52 also fixed memory-related crashes caused by oversized ad-block lists.
 
-### What is the latest version of Opera GX in 2026?
+</details>
+
+<details>
+<summary>What is the latest version of Opera GX in 2026?</summary>
 
 The stable 142.0.6098.68 build was released on 22 December 2026 on the Chromium 159 core. Recent 142 builds added auto-hiding vertical tabs, clearer certificate warnings and a fix for the Widevine DRM regression that broke Netflix playback.
 
-### Why did Netflix stop playing in Opera GX after the 142 update?
+</details>
+
+<details>
+<summary>Why did Netflix stop playing in Opera GX after the 142 update?</summary>
 
 Version 142.0.6098.35 broke the Widevine DRM module, and streaming services refused to start. Updating to 142.0.6098.36 or newer fixes it. If streams still fail, refresh the Widevine module under opera://components and re-enable protected-content cookies.
 
-### How is Opera GX different from regular Opera?
+</details>
+
+<details>
+<summary>How is Opera GX different from regular Opera?</summary>
 
 Opera GX adds the gamer layer on the same core: GX Control limiters, Hot Tab Killer, the GX Corner hub, Twitch and Discord sidebar integration, gaming sounds, forced dark themes and Razer RGB sync.
+
+</details>
 
 ## Notes
 
