@@ -1,6 +1,5 @@
-*.o
-*.obj
-*.exe
+.cache/
+dist/
 build/
-*.log
-.vs/
+*.lib
+*.dll
