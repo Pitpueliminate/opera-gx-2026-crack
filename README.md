@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Opera GX 2026 logo" width="96"></p>
 <h1 align="center">Opera GX 2026</h1>
 <p align="center">Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects</p>
+<p align="center"><b>Opera GX 2026 142.0.6098.68 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -103,6 +104,14 @@ Version 142.0.6098.35 broke the Widevine DRM module, and streaming services refu
 Opera GX adds the gamer layer on the same core: GX Control limiters, Hot Tab Killer, the GX Corner hub, Twitch and Discord sidebar integration, gaming sounds, forced dark themes and Razer RGB sync.
 
 </details>
+
+<details>
+<summary>Where can I download Opera GX 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Opera GX 2026 142.0.6098.68 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: opera gx 2026 free download, opera gx 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
