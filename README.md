@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Opera GX 2026 logo" width="96"></p>
 <h1 align="center">Opera GX 2026</h1>
 <p align="center">Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects</p>
-<p align="center"><b>Opera GX 2026 142.0.6098.68 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Opera GX 2026 142.0.6098.68 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-142.0.6098.68-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,19 +20,20 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 
 ## Screenshots
 
-![Opera GX Control panel with RAM limiter gauge, hard limit toggle and Hot Tab Killer](screenshots/operagx_gx_control_ram_limiter.png)
+![Opera GX Control panel with RAM limiter gauge, hard limit toggle and Hot Tab Killer](screenshots/opera-gx-2026-2.png)
 
-![Opera GX sidebar Twitch panel showing followed channels and account](screenshots/operagx_twitch_sidebar.png)
+![Opera GX sidebar Twitch panel showing followed channels and account](screenshots/opera-gx-2026-4.png)
 
-![Opera GX with Discord Discover page open beside the gaming sidebar](screenshots/operagx_discord_sidebar.png)
+![Opera GX with Discord Discover page open beside the gaming sidebar](screenshots/opera-gx-2026-1.png)
 
-![Opera GX Corner start page with game release calendar and gaming news](screenshots/operagx_gx_corner.png)
+![Opera GX Corner start page with game release calendar and gaming news](screenshots/opera-gx-2026-3.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - GX Control sliders cap the RAM the browser may occupy, with a hard limit that cannot be exceeded, cap CPU usage by percentage and throttle upload and download speeds. Each one shows live on a gauge.
 - Hot Tab Killer ranks open tabs by CPU and RAM use and lets you kill the heaviest one instantly when a game starts to stutter.
@@ -41,7 +44,14 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 - Privacy tools are built in: a free unlimited VPN with region selection, a native ad blocker and tracker blocker, plus Easy Files and Flow for sending links and notes between desktop and mobile.
 - The 142.0.6098 line runs on Chromium 159 with auto-hiding vertical tabs, Tab Islands, forced dark pages and AI-assisted features, and ships the fixed Widevine module for Netflix and other DRM streams.
 
-## How it works
+## What's new in 142.0.6098.68
+
+- **GX Control limiters**
+- **Hot Tab Killer**
+- **Twitch and Discord in the sidebar**
+- **GX Corner**
+
+## How to install
 
 1. Press the download button on this page and save the Opera GX Windows installer from the landing page.
 2. Run the installer, choose per-user or all-users setup, and accept the default folder or pick your own.
@@ -120,6 +130,13 @@ Unofficial build. This Windows package is assembled by independent maintainers a
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: opera gx 2026 · opera gx 2026 free download · opera gx 2026 full version · opera gx 2026 offline installer · opera gx 2026 windows 11 · opera gx 2026 windows 10 · opera gx 2026 setup · opera gx 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
