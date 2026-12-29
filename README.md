@@ -34,7 +34,6 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 
 ## Features
 
-
 - GX Control sliders cap the RAM the browser may occupy, with a hard limit that cannot be exceeded, cap CPU usage by percentage and throttle upload and download speeds. Each one shows live on a gauge.
 - Hot Tab Killer ranks open tabs by CPU and RAM use and lets you kill the heaviest one instantly when a game starts to stutter.
 - The Twitch panel follows your channels and shows live streams. Discord runs in its own sidebar panel, so chat and streams stay open next to the game without extra windows.
@@ -122,7 +121,6 @@ Use the download button on this page — it opens the Opera GX 2026 142.0.6098.6
 
 </details>
 
-
 ## Notes
 
 Unofficial build. This Windows package is assembled by independent maintainers and is not an Opera release. Trademarks belong to their owners, and the build comes with no warranty.
@@ -130,9 +128,6 @@ Unofficial build. This Windows package is assembled by independent maintainers a
 <p align="center">
   <a href="https://software-expert.cc/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: opera gx 2026 · opera gx 2026 free download · opera gx 2026 full version · opera gx 2026 offline installer · opera gx 2026 windows 11 · opera gx 2026 windows 10 · opera gx 2026 setup · opera gx 2026 x64*
 
 ## Credits
 
