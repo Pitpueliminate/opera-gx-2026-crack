@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Opera GX 2026 is Opera's gaming-focused browser for Windows, currently at version 142.0.6098.68, released on 22 December 2026 on top of Chromium 159. The whole thing is built around GX Control, a set of sliders and gauges that cap how much CPU, RAM and network bandwidth the browser may take, so downloads, streams and background tabs stay off your game's resources. Twitch and Discord sit in the sidebar, and colours, wallpapers, sounds and layout can all be swapped to match your setup.
@@ -29,7 +29,7 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 ![Opera GX Corner start page with game release calendar and gaming news](screenshots/opera-gx-2026-3.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the Opera GX 2026 142.0.6098.6
 Unofficial build. This Windows package is assembled by independent maintainers and is not an Opera release. Trademarks belong to their owners, and the build comes with no warranty.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
