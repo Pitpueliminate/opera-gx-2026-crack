@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="Opera GX 2026 logo" width="96"></p>
-<h1 align="center">Opera GX 2026</h1>
+<h1 align="center">Opera GX 142 for Windows 10 and 11 — Installer, GX Control and first start</h1>
 <p align="center">Gaming browser for Windows with CPU/RAM/network limiters, built-in Discord and Twitch, themes and sound effects</p>
 <p align="center"><b>Opera GX 2026 142.0.6098.68 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.opera.com/gx">opera.com/gx</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_opera-gx-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -52,7 +54,7 @@ The 142 line moved GX to the Chromium 159 core and brought auto-hiding vertical 
 
 ## How to install
 
-1. Press the download button on this page and save the Opera GX Windows installer from the landing page.
+1. Open the official download page and save the Opera GX Windows installer from the landing page.
 2. Run the installer, choose per-user or all-users setup, and accept the default folder or pick your own.
 3. On first start choose a theme, wallpaper and sound set in the setup wizard, then let the browser import bookmarks and passwords from your current browser.
 4. Open GX Control from the sidebar gauge icon and set the RAM, CPU and network limits to whatever headroom you want left for games.
@@ -117,7 +119,21 @@ Opera GX adds the gamer layer on the same core: GX Control limiters, Hot Tab Kil
 <details>
 <summary>Where can I download Opera GX 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Opera GX 2026 142.0.6098.68 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: opera gx 2026 free download, opera gx 2026 download for Windows.
+The official opera.com/gx page offers the current GX build for Windows and lists the 142 changelog on the Opera blog. Download it there, install and sign in only if you want sync. Requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Why does Netflix or another streaming service not play after the 142 update?</summary>
+
+Some sites reject the browser because of a Widevine module or regional policy. Update the Widevine component in opera://components, turn off the ad blocker and VPN for that site, then reload. If it still fails, test in a clean profile.
+
+</details>
+
+<details>
+<summary>How do I remove the sidebar entries I never use?</summary>
+
+Right-click the sidebar → Manage Sidebar and turn off Twitch, Discord and other items. Full appearance control is under Easy Setup (top right) → Appearance.
 
 </details>
 
