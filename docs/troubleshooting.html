@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opera GX 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for Opera GX 2026.">
+<title>Opera GX high memory use or video not playing</title>
+<meta name="description" content="Check GX Control limits, extensions and Widevine before reinstalling Opera GX.">
 <link rel="canonical" href="https://pitpueliminate.github.io/opera-gx-2026-crack/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>Opera Guide</strong></a><a href="https://github.com/Pitpueliminate/opera-gx-2026-crack">View on GitHub</a></nav>
 <main>
-<h1>Opera GX 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>Opera GX high memory use or video not playing</h1>
+<p class="lead">Common checks for Opera GX 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Opera GX still uses a lot of RAM after setting limits</h2>
+<p>Open GX Control and check the enabled limits: the RAM limiter works per-tab and clears background tabs. Restart the browser after changing limits. Extensions, open tabs and the sidebar apps all count towards memory.</p>
+<h2>2. Streaming video stopped playing after the update</h2>
+<p>Open opera://components and update Widevine. Turn the ad blocker and VPN off for the site, check the region in the site settings, and reload. Protected playback does not work through some VPN locations.</p>
+<h2>3. The sidebar Twitch or Discord tab does not load</h2>
+<p>Right-click the sidebar item → Reload, or manage the sidebar and re-add it. Network-wide ad blockers and DNS filters sometimes block these widgets; test with them disabled.</p>
+<h2>4. Sync did not bring over bookmarks or passwords</h2>
+<p>Sign in with the same Opera account on both machines and enable Sync in the settings. Changes on the first device can take a moment to appear; press Sync now in the sync tab.</p>
+<h2>5. The browser is slow after installing extensions</h2>
+<p>Open opera://extensions and disable anything you do not need. Also check the startup boost and battery-saving options under Easy Setup; turn them off if the laptop is on AC power.</p>
+<h2>6. How to return to a clean Opera GX install</h2>
+<p>Close the browser and rename the profile folder %APPDATA%\Opera Software\Opera GX Stable to .bak, then start it again. This resets settings, extensions and sidebars while leaving your synced data on the account.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Pitpueliminate/opera-gx-2026-crack">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
